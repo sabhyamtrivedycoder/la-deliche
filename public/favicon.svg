@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#FF6B2B" />
+  <rect x="3" y="3" width="58" height="58" rx="13" stroke="#A8F0C2" stroke-opacity="0.7" stroke-width="2" />
+  <!-- Cloche Finial -->
+  <circle cx="32" cy="17" r="3.2" fill="#FFFDF9" />
+  <!-- Cloche Dome -->
+  <path d="M16 37C16 27.6112 23.1634 20 32 20C40.8366 20 48 27.6112 48 37H16Z" fill="#FFFDF9" />
+  <!-- Plate Rim -->
+  <rect x="13" y="38.5" width="38" height="3.2" rx="1.6" fill="#A8F0C2" />
+  <!-- Monogram -->
+  <text x="32" y="53" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" letter-spacing="2" fill="#FFFDF9">LD</text>
+</svg>
